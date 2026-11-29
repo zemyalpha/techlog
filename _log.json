@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "CI 타입 체크 7.5분을 1.25분으로 — TypeScript 7.0 Go 네이티브 컴파일러 실전 마이그레이션 가이드",
+    "lang": "ko",
+    "keywords": [
+      "TypeScript 7.0",
+      "Go 네이티브 컴파일러",
+      "tsgo",
+      "typescript-eslint",
+      "병렬 타입 체크",
+      "프론트엔드 빌드"
+    ],
+    "filename": "2026-11-29-typescript-7-go-native-compiler-migration-guide.md",
+    "word_count": 4500,
+    "quality_score": "pass"
+  },
+  {
     "date": "2026-11-27",
     "title": "에이전트가 재시작 없이 추론 엔진을 다시 쓴다 — Together Compiler '지속 컴파일' 설계 해부",
     "lang": "ko",
