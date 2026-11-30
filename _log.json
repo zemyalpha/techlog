@@ -2412,5 +2412,21 @@
     "filename": "2026-11-28-postgresql-19-repack-plan-advice-upgrade-guide.md",
     "word_count": 4300,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "GitHub Agentic Workflows GA 실전 가이드 — 마크다운 한 장으로 CI 삐걱거릴 때 에이전트를 부르는 법",
+    "lang": "ko",
+    "keywords": [
+      "GitHub Agentic Workflows",
+      "gh-aw",
+      "GitHub Actions",
+      "코딩 에이전트",
+      "safe-outputs",
+      "AI Credits"
+    ],
+    "filename": "2026-11-30-github-agentic-workflows-ga-markdown-actions-guide.md",
+    "word_count": 4200,
+    "quality_score": "pass"
   }
 ]
