@@ -1059,5 +1059,21 @@
     "filename": "2026-11-25-rust-1-100-never-type-dropguard-cargo-cooldown.md",
     "word_count": 3200,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "JavaScript 없이 자동 리사이즈되는 폼과 칼럼 — Baseline 2026의 field-sizing·sibling-count()·@scope 실전 가이드",
+    "lang": "ko",
+    "keywords": [
+      "Baseline 2026",
+      "field-sizing",
+      "sibling-count",
+      "CSS 네스팅",
+      "Web Platform",
+      "프론트엔드"
+    ],
+    "filename": "2026-12-02-baseline-2026-css-field-sizing-sibling-count-scope.md",
+    "word_count": 4300,
+    "quality_score": "pass"
   }
 ]
