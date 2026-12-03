@@ -2445,5 +2445,22 @@
     "filename": "2026-12-01-anthropic-lattice-cryptanalysis-cirg-ml-kem-developer-guide.md",
     "word_count": 4300,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "드래프트는 더 이상 제 캐시를 만들지 않는다 — 텐센트 DFly2가 희소 어텐션 시대의 추측적 디코딩을 다시 쓰는 방식",
+    "lang": "ko",
+    "keywords": [
+      "추측적 디코딩",
+      "speculative decoding",
+      "DFly2",
+      "AngelSpec",
+      "희소 어텐션",
+      "KV 캐시",
+      "롱컨텍스트 추론"
+    ],
+    "filename": "2026-12-03-dfly2-sparse-attention-speculative-decoding-kv-index-share.md",
+    "word_count": 4300,
+    "quality_score": "pass"
   }
 ]
