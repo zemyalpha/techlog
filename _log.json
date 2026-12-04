@@ -2462,5 +2462,22 @@
     "filename": "2026-12-03-dfly2-sparse-attention-speculative-decoding-kv-index-share.md",
     "word_count": 4300,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Cloudflare Kitesurf 오픈소스 공개 — Chromium 없이 AI 에이전트용 브라우저를 Docker로 띄워 Playwright 붙이는 법",
+    "lang": "ko",
+    "keywords": [
+      "Kitesurf",
+      "Cloudflare Workers",
+      "AI 에이전트",
+      "headless browser",
+      "Chrome DevTools Protocol",
+      "Puppeteer",
+      "Playwright"
+    ],
+    "filename": "2026-12-04-cloudflare-kitesurf-open-source-agent-browser-guide.md",
+    "word_count": 5700,
+    "quality_score": "pass"
   }
 ]
