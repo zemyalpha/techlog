@@ -2479,5 +2479,22 @@
     "filename": "2026-12-04-cloudflare-kitesurf-open-source-agent-browser-guide.md",
     "word_count": 5700,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "프롬프트에 'JSON으로 답해줘'라고 쓰는 순간 파이프라인은 이미 무너졌다 — LLM 구조화 출력 3단계 신뢰성 계층 실전 가이드",
+    "lang": "ko",
+    "keywords": [
+      "구조화 출력",
+      "structured outputs",
+      "JSON Schema",
+      "Pydantic",
+      "constrained decoding",
+      "LLM 파이프라인",
+      "Instructor"
+    ],
+    "filename": "2026-12-05-llm-structured-output-json-schema-reliability-guide.md",
+    "word_count": 4300,
+    "quality_score": "pass"
   }
 ]
