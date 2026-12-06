@@ -2496,5 +2496,20 @@
     "filename": "2026-12-05-llm-structured-output-json-schema-reliability-guide.md",
     "word_count": 4300,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Python 3.14에서 프리스레딩이 '공식 지원'된다는 말의 실제 의미 — GIL 제거의 현실과 마이그레이션 체크리스트",
+    "lang": "ko",
+    "keywords": [
+      "Python 3.14",
+      "free-threading",
+      "GIL",
+      "PEP 779",
+      "병렬 처리"
+    ],
+    "filename": "2026-12-06-python-3-14-free-threading-official-support-reality.md",
+    "word_count": 5102,
+    "quality_score": "pass"
   }
 ]
