@@ -1075,5 +1075,21 @@
     "filename": "2026-12-02-baseline-2026-css-field-sizing-sibling-count-scope.md",
     "word_count": 4300,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "LLM도 못 잡는 100만 분의 1짜리 버그, AWS Project C2는 '증명'으로 잡는다",
+    "lang": "ko",
+    "keywords": [
+      "Project C2",
+      "AWS re:Invent 2026",
+      "Lean theorem prover",
+      "형식 검증",
+      "Kiro Crew",
+      "AI 코드 리뷰"
+    ],
+    "filename": "2026-12-07-aws-project-c2-lean-proof-rare-bug-hunting.md",
+    "word_count": 7200,
+    "quality_score": "pass"
   }
 ]
