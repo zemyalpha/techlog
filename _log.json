@@ -2511,5 +2511,22 @@
     "filename": "2026-12-06-python-3-14-free-threading-official-support-reality.md",
     "word_count": 5102,
     "quality_score": "pass"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Copilot Fusion은 라우터를 얹고, Freehand는 하네스를 벗겼다 — 에이전트 코딩의 지능이 갈라지는 두 방향",
+    "lang": "ko",
+    "keywords": [
+      "Copilot Fusion",
+      "Freehand",
+      "에이전트 코딩",
+      "multi-model routing",
+      "agent harness",
+      "Terminal-Bench",
+      "Bitter Lesson"
+    ],
+    "filename": "2026-12-08-copilot-fusion-routing-vs-freehand-minimal-harness.md",
+    "word_count": 4700,
+    "quality_score": "pass"
   }
 ]
